@@ -1,0 +1,15 @@
+node_modules/
+*.log
+.env
+.env.local
+.DS_Store
+Thums.db
+.vscode/
+.idea/
+__pychache__/
+*.рус
+build/
+dist/
+*.sqlite3
+*.bak
+*.tmp
